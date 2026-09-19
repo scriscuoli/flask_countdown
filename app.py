@@ -8,7 +8,7 @@ app = Flask(__name__)
 
 
 def get_retirement():
-    retirement = datetime(2027, 2, 26,0,0)
+    retirement = datetime(2027, 2, 25,0,0)
     return retirement
 
 
@@ -18,7 +18,7 @@ def get_countdown():
     delta = retirement - now
 
     t = date.today().isoformat()  # e.g. '2026-09-02'
-    weekdays = np.busday_count(t, '2027-02-26')
+    weekdays = np.busday_count(t, '2027-02-25')
 
     days = delta.days
     hours, remainder = divmod(delta.seconds, 3600)
