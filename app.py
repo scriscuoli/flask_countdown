@@ -14,7 +14,7 @@ def get_retirement():
 
 
 def get_countdown():
-    now = datetime.now(tzinfo=ZoneInfo("America/New_York"))
+    now = now = datetime.now(ZoneInfo("America/New_York"))
     retirement = get_retirement()
     delta = retirement - now
 
